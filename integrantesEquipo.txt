@@ -1,12 +1,6 @@
-matrícula: A01742073
-nombre: Christopher Evans
-carrera: ITC
-matrícula: A01742073
-nombre: Christopher Evans
-carrera: ITC
-matrícula: A01742073
-nombre: Christopher Evans
-carrera: ITC
+Matrícula: A1742309
+Nombre: María Fernanda Beltrán
+Carrera: IMD
 matrícula: A01742073
 nombre: Christopher Evans
 carrera: ITC
